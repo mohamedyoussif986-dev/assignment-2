@@ -1,0 +1,18 @@
+
+
+import 'dart:io';
+
+void main() {
+  print("Enter an integer:");
+  int n = int.parse(stdin.readLineSync()!);
+
+  int reversed = 0;
+
+  while (n > 0) {
+    int digit = n % 10;
+    reversed = reversed * 10 + digit;
+    n ~/= 10;
+  }
+
+  print("Reversed number = $reversed");
+}
